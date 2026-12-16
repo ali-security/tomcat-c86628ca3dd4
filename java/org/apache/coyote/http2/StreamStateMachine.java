@@ -139,6 +139,11 @@ class StreamStateMachine {
     }
 
 
+    final synchronized boolean canReset() {
+        return state.canReset();
+    }
+
+
     final synchronized boolean canRead() {
         return state.canRead();
     }
